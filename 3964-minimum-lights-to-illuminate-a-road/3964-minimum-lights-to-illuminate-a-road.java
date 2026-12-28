@@ -1,24 +1,31 @@
 class Solution {
     public int minLights(int[] lights) {
         int n = lights.length;
-        int[] lit = new int[n + 1];
+        int[] diff = new int[n + 1];
+
         for (int i = 0; i < n; i++) {
-            int v = lights[i];
-            if (v > 0) {
-                lit[Math.max(0, i - v)]++;
-                lit[Math.min(n, i + v + 1)]--;
+            if (lights[i] > 0) {
+                int left = Math.max(0, i - lights[i]);
+                int right = Math.min(n - 1, i + lights[i]);
+                diff[left]++;
+                diff[right + 1]--;
             }
         }
 
-        Arrays.parallelPrefix(lit, Integer::sum);  
         int ans = 0;
-        for (int i = 0; i < n;)
-            if (lit[i] > 0) {
-                i++;
-            } else {  
-                ans++;
-                i += 3;
+        int active = 0;
+        int coveredUntil = -1;
+
+        for (int i = 0; i < n; i++) {
+            active += diff[i];
+            if (active > 0 || i <= coveredUntil) {
+                continue;
             }
+            ans++;
+            int place = Math.min(i + 1, n - 1);
+            coveredUntil = place + 1;
+        }
+
         return ans;
     }
 }
