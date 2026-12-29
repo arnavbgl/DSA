@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/arnavbgl/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Math
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0672-bulb-switcher-ii](https://github.com/arnavbgl/DSA/tree/master/0672-bulb-switcher-ii) |
 | [4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i](https://github.com/arnavbgl/DSA/tree/master/4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i) |
 | [4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii](https://github.com/arnavbgl/DSA/tree/master/4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/arnavbgl/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i](https://github.com/arnavbgl/DSA/tree/master/4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i) |
 | [4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii](https://github.com/arnavbgl/DSA/tree/master/4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Simulation
 |  |
 | ------- |
@@ -77,4 +80,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/arnavbgl/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
