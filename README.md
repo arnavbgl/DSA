@@ -9,6 +9,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [2262-total-appeal-of-a-string](https://github.com/arnavbgl/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arnavbgl/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/arnavbgl/DSA/tree/master/3842-toggle-light-bulbs) |
+| [4158-sum-of-integer-scores](https://github.com/arnavbgl/DSA/tree/master/4158-sum-of-integer-scores) |
+| [4159-longest-valid-subarray-with-missing-average](https://github.com/arnavbgl/DSA/tree/master/4159-longest-valid-subarray-with-missing-average) |
 ## String
 |  |
 | ------- |
@@ -32,11 +34,13 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arnavbgl/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arnavbgl/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4158-sum-of-integer-scores](https://github.com/arnavbgl/DSA/tree/master/4158-sum-of-integer-scores) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/arnavbgl/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/arnavbgl/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [4161-maximum-subarray-sum-after-negating-up-to-two-segments](https://github.com/arnavbgl/DSA/tree/master/4161-maximum-subarray-sum-after-negating-up-to-two-segments) |
 ## Math
 |  |
 | ------- |
@@ -46,6 +50,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [4153-maximum-reachable-level](https://github.com/arnavbgl/DSA/tree/master/4153-maximum-reachable-level) |
 | [4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i](https://github.com/arnavbgl/DSA/tree/master/4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i) |
 | [4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii](https://github.com/arnavbgl/DSA/tree/master/4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii) |
+| [4158-sum-of-integer-scores](https://github.com/arnavbgl/DSA/tree/master/4158-sum-of-integer-scores) |
+| [4160-maximum-power-value](https://github.com/arnavbgl/DSA/tree/master/4160-maximum-power-value) |
 ## Brainteaser
 |  |
 | ------- |
@@ -74,6 +80,9 @@ A collection of LeetCode questions to ace the coding interview!
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/arnavbgl/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i](https://github.com/arnavbgl/DSA/tree/master/4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i) |
 | [4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii](https://github.com/arnavbgl/DSA/tree/master/4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii) |
+| [4158-sum-of-integer-scores](https://github.com/arnavbgl/DSA/tree/master/4158-sum-of-integer-scores) |
+| [4159-longest-valid-subarray-with-missing-average](https://github.com/arnavbgl/DSA/tree/master/4159-longest-valid-subarray-with-missing-average) |
+| [4161-maximum-subarray-sum-after-negating-up-to-two-segments](https://github.com/arnavbgl/DSA/tree/master/4161-maximum-subarray-sum-after-negating-up-to-two-segments) |
 ## Simulation
 |  |
 | ------- |
@@ -84,6 +93,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/arnavbgl/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [4159-longest-valid-subarray-with-missing-average](https://github.com/arnavbgl/DSA/tree/master/4159-longest-valid-subarray-with-missing-average) |
+| [4161-maximum-subarray-sum-after-negating-up-to-two-segments](https://github.com/arnavbgl/DSA/tree/master/4161-maximum-subarray-sum-after-negating-up-to-two-segments) |
 ## Graph Theory
 |  |
 | ------- |
@@ -105,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/arnavbgl/DSA/tree/master/0278-first-bad-version) |
+## Segment Tree
+|  |
+| ------- |
+| [4161-maximum-subarray-sum-after-negating-up-to-two-segments](https://github.com/arnavbgl/DSA/tree/master/4161-maximum-subarray-sum-after-negating-up-to-two-segments) |
 <!---LeetCode Topics End-->
